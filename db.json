@@ -1,0 +1,18 @@
+{
+  "articles": [
+    {
+      "id": 1,
+      "title": "React Hooksの完全理解",
+      "author": "Tech Taro",
+      "createdAt": "2026-05-14",
+      "body": "## 概要\n\nReact のフックを使いこなすための整理メモです。\n\n- useState で状態を管理する\n- useEffect で副作用を扱う\n- 再レンダリングのタイミングを意識する"
+    },
+    {
+      "id": 2,
+      "title": "Tailwind CSSで爆速コーディング",
+      "author": "Front Engineer",
+      "createdAt": "2026-05-15",
+      "body": "## メモ\n\nユーティリティクラスを組み合わせることで、画面のレイアウト調整を素早く進められます。"
+    }
+  ]
+}
