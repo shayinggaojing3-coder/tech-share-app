@@ -2,7 +2,8 @@ import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { useSearch } from "../hooks/useSearch";
 
-const API_URL = "http://localhost:3000/articles";
+const API_BASE_URL = import.meta.env.VITE_API_URL || "http://localhost:3000";
+const API_URL = `${API_BASE_URL}/articles`;
 
 export default function Home() {
   const [articles, setArticles] = useState([]);
